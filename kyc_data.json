@@ -1,0 +1,10 @@
+{
+  "9876543210": {
+    "name": "Rohan Shinde",
+    "pan": "ABCDE1234F",
+    "dob": "01-01-2000",
+    "address": "Mumbai",
+    "kyc_status": "VERIFIED",
+    "preapproved_amount": 300000
+  }
+}
